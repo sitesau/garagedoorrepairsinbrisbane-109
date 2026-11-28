@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1004,
+  "structure": "umbrella",
+  "slug": "garagedoorrepairsinbrisbane-109",
+  "project": "garage-door-repairs-brisbane-what-to-expect-b5fbe36e8482e280ae8",
+  "parent_t1_ref": "garagedoorrepairsinbrisbane-154",
+  "node_role": "feeder",
+  "money_target": "garagedoorrepairsinbrisbane.com.au",
+  "primary_kw": "garage door repairs brisbane what to expect",
+  "intended_url": "https://aumedia.neocities.org/garage-door-repairs-brisbane-what-to-expect-b5fbe36e8482e280ae8/",
+  "tier": "T2",
+  "writeback_nonce": "32e2c5995162c2a8",
+  "links": [
+    {
+      "target_url": "http://garage-door-repairs-brisbane-pros-and-cons-a1a58335af1dc54a2a3c.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "http://garage-door-repairs-brisbane-pros-and-cons-a1a58335af1dc54a2a3c.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
